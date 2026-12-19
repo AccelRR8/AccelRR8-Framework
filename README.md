@@ -1,6 +1,6 @@
 # Use the AccelRR8 Framework to Grow Value Exponentially
 
-![The AccelRR8 Framework helps enterprising leaders harness proven accelerators to grow value exponentially at scale](./img/accelrr8-framework.webp)
+![The AccelRR8 Framework helps enterprising leaders harness proven accelerators to grow value exponentially at scale](./docs/img/accelrr8-framework.webp)
 
 The AccelRR8 Framework is an actionable tool that helps leaders use proven methods to grow value exponentially - generating exponentially better products, services, financials, and inspiration in complex, large scale enterprises and ecosystems.  
 
